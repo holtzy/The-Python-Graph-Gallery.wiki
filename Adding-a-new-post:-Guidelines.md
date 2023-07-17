@@ -19,7 +19,12 @@ Then you have to:
    - `title`: the main title that will appear in big at the very top of the blogpost
    - `description`: the first chunk of text that will appear under the title. You can use html here, so feel free to include some links and formatting.
    - `family`: must be be one of: `evolution`, `ranking`, `distribution`, `general`, `correlation`, `partOfAWhole`, `flow`
+   - `chartType`: it must be one of the `id` used in [this file](https://github.com/holtzy/The-Python-Graph-Gallery/blob/master/src/util/sectionDescriptions.js).
+   - `slug`: very important: must be the same as the file name, but without the `.ipynb` extension
+   - `keywords`: will be passed to the html page header
+   - `seoDescription`: will be used for the `description` header meta tag of the html page. So think about what google wants to know about your post. Text only.
 
+Do not change anything else outside of those properties 🙏.
 
 
 ### Step x: Create a Pull Request
