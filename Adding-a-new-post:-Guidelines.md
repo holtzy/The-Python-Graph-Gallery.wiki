@@ -3,10 +3,10 @@ Here are the steps to follow to create a new post in the python graph gallery. P
 Thanks a lot for your contribution! 🙏
 
 
-_Step 1: Fork the repo_
+**Step 1: Fork the repo**
 Fork the python graph gallery [GitHub repository](https://github.com/holtzy/The-Python-Graph-Gallery)
 
-_Step 2: Add a new notebook
+**Step 2: Add a new notebook**
 The best way to add a new notebook is to copy-paste one of the existing notebooks. They are all in the folder `/src/notebooks/`
 
 Then you have to:
@@ -18,8 +18,7 @@ Then you have to:
 
 
 
-
-_Step x: Create a Pull Request
+**Step x: Create a Pull Request**
 
 
 https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/working-with-your-remote-repository-on-github-or-github-enterprise/creating-an-issue-or-pull-request-from-github-desktop#creating-a-pull-request
