@@ -1,4 +1,4 @@
-Here are the steps to follow to create a new post in the python graph gallery. Post suggestion are made through GitHub pull requests.
+Here are the steps to follow to create a new post in the [python graph gallery](https://www.python-graph-gallery.com). Post suggestions are made through GitHub pull requests.
 
 Thanks a lot for your contribution! 🙏
 
