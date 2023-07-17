@@ -13,7 +13,7 @@ Fork the python graph gallery [GitHub repository](https://github.com/holtzy/The-
 The best way to add a new notebook is to copy-paste one of the existing notebooks. They are all in the folder `/src/notebooks/`
 
 Then you have to:
-- **rename** the file. Please start at 500 and find a number that is not taken yet. Keep the `.ipynb` extension.
+- **rename** the file. All post names start with a number, like `199-matplotlib-style-sheets.ipynb`. Please start yours with a number above 500. (find a number that is not taken yet). Keep the `.ipynb` extension.
 - modify the notebook **content**. See the page for indication on how to write a good blogpost
 - modify the notebook **metadata**. Do do this you have to open the notebook as a text file.
    - `title`: the main title that will appear in big at the very top of the blogpost
