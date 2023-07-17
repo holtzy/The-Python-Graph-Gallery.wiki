@@ -13,12 +13,12 @@ Fork the python graph gallery [GitHub repository](https://github.com/holtzy/The-
 The best way to add a new notebook is to copy-paste one of the existing notebooks. They are all in the folder `/src/notebooks/`
 
 Then you have to:
-- rename the file. Please start at 500 and find a number that is not taken yet. Keep the `.ipynb` extension.
-- modify the notebook content. See the page for indication on how to write a good blogpost
-- modify the notebook `metadata`. Do do this you have to open the notebook as a text file.
-   - title: the main title that will appear in big at the very top of the blogpost
-   - description: the first chunk of text that will appear under the title. You can use html here, so feel free to include some links and formatting.
-   - family: must be be one of: `evolution`, `ranking`, `distribution`, `general`, `correlation`, `partOfAWhole`, `flow`
+- **rename** the file. Please start at 500 and find a number that is not taken yet. Keep the `.ipynb` extension.
+- modify the notebook **content**. See the page for indication on how to write a good blogpost
+- modify the notebook **metadata**. Do do this you have to open the notebook as a text file.
+   - `title`: the main title that will appear in big at the very top of the blogpost
+   - `description`: the first chunk of text that will appear under the title. You can use html here, so feel free to include some links and formatting.
+   - `family`: must be be one of: `evolution`, `ranking`, `distribution`, `general`, `correlation`, `partOfAWhole`, `flow`
 
 
 
