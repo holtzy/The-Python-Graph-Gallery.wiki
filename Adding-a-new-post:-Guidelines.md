@@ -7,6 +7,7 @@ Thanks a lot for your contribution! 🙏
 
 Fork the python graph gallery [GitHub repository](https://github.com/holtzy/The-Python-Graph-Gallery)
 
+<br/><br/>
 
 ### Step 2: Add a new notebook
 
