@@ -2,12 +2,13 @@ Here are the steps to follow to create a new post in the python graph gallery. P
 
 Thanks a lot for your contribution! 🙏
 
+<br/>
 
 ### Step 1: Fork the repo
 
 Fork the python graph gallery [GitHub repository](https://github.com/holtzy/The-Python-Graph-Gallery)
 
-<br/><br/>
+<br/>
 
 ### Step 2: Add a new notebook
 
@@ -27,8 +28,8 @@ Then you have to:
 
 Do not change anything else outside of those properties 🙏.
 
+<br/>
 
 ### Step x: Create a Pull Request
 
-
-https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/working-with-your-remote-repository-on-github-or-github-enterprise/creating-an-issue-or-pull-request-from-github-desktop#creating-a-pull-request
+Create a [pull request](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/working-with-your-remote-repository-on-github-or-github-enterprise/creating-an-issue-or-pull-request-from-github-desktop#creating-a-pull-request) and I will check your work!
