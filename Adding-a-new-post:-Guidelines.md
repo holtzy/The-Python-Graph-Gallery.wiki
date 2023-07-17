@@ -30,6 +30,16 @@ Do not change anything else outside of those properties 🙏.
 
 <br/>
 
-### Step x: Create a Pull Request
+### Step 3: Link your post from parent pages.
+
+Let's say you wrote a post about an awesome box plot. You have to:
+- create a screenshot of this boxplot
+- include this screenshot in the `boxplot.js` parent page.
+
+TODO: detail this
+
+<br/>
+
+### Step 4: Create a Pull Request
 
 Create a [pull request](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/working-with-your-remote-repository-on-github-or-github-enterprise/creating-an-issue-or-pull-request-from-github-desktop#creating-a-pull-request) and I will check your work!
