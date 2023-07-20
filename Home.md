@@ -6,6 +6,6 @@ Welcome to the The-Python-Graph-Gallery wiki!
 
 - want to add some content? Thanks a lot 🙏! Here are [the guidelines](https://github.com/holtzy/The-Python-Graph-Gallery/wiki/Adding-a-new-post:-Guidelines) to understand how to open a pull request.
 
-- want to add a brand new blogpost? Take a look at the [best practices](https://github.com/holtzy/The-Python-Graph-Gallery/wiki/New-post-%E2%80%90%E2%80%90---best-practices).
+- want to add a brand new blogpost? Take a look at the [best practices](https://github.com/holtzy/The-Python-Graph-Gallery/wiki/New-post--best-practices).
 
 
