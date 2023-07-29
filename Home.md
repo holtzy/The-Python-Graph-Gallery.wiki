@@ -4,8 +4,9 @@ Welcome to the The-Python-Graph-Gallery wiki!
 
 - found a bug? A typo? [Open an issue](https://github.com/holtzy/The-Python-Graph-Gallery/issues).
 
-- want to add some content? Thanks a lot 🙏! Here are [the guidelines](https://github.com/holtzy/The-Python-Graph-Gallery/wiki/Adding-a-new-post:-Guidelines) to understand how to open a pull request.
+- want to create a new post? Thanks a lot 🙏! 
+   - Here are the [technical guidelines](https://github.com/holtzy/The-Python-Graph-Gallery/wiki/How-to-create-a-new-post)
+   - Here are the [best practices](https://github.com/holtzy/The-Python-Graph-Gallery/wiki/New-post-check-list) to follow
 
-- want to add a brand new blogpost? Take a look at the best practices.
 
 
