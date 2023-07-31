@@ -13,6 +13,7 @@ See a good example [here](https://python-graph-gallery.com/500-network-chart-wit
 - ✅ At least 2 titles of level 2 (`##`)
 - ✅ There is a section about libraries with link to the matplotlib, seaborn or plotly parent page.
 - ✅ There is a section about the dataset being used 
+- ✅ Not more than ~40 characters for the title 
 
 
 ### Text
@@ -25,3 +26,6 @@ See a good example [here](https://python-graph-gallery.com/500-network-chart-wit
 ### Code
 - ✅ indent your code. A line of code should not have more than ~100 characters
 - ✅ comment your code. Above a code chunk. Next to it for a single line.
+
+### Plot
+- ✅ use a proper `figsize=(width, height)` to make sure the plot fits the screen
