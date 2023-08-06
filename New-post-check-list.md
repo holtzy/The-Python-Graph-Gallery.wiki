@@ -29,3 +29,4 @@ See a good example [here](https://python-graph-gallery.com/500-network-chart-wit
 
 ### Plot
 - ✅ use a proper `figsize=(width, height)` to make sure the plot fits the screen
+- ✅ if plot is made from a dataset (csv, xlsx, json..) -> data file must be store in the data folder of the gallery
